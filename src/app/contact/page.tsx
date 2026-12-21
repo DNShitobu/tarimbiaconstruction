@@ -64,7 +64,7 @@ export default function ContactPage() {
               <div className="mt-8">
                 <h3 className="text-xl font-bold text-primary mb-4">Map</h3>
                 <div className="bg-gray-200 h-64 rounded-lg flex items-center justify-center">
-                  <p className="text-gray-500">Map Placeholder - Accra, Ghana</p>
+                  <p className="text-gray-500">Map Placeholder - Kootingli, Tamale, Ghana</p>
                 </div>
               </div>
             </div>

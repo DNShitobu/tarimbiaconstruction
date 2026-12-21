@@ -173,8 +173,8 @@ export const NEWS = [
 ];
 
 export const CONTACT_INFO = {
-  address: "Industrial Area, Accra, Ghana",
-  phone: "+233 302 123 456 | 024 123 4567",
+  address: "Kootingli, Tamale, Ghana",
+  phone: "+233 55 386 3986 | +233 59 894 8432",
   email: "info@tarimbiaconstruction.com",
   digitalAddress: "GA-123-4567",
 };
