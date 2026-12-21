@@ -13,6 +13,29 @@ const VIDEO_EXT = new Set([".mp4", ".webm", ".mov"]);
 
 type MediaItem = { name: string; src: string; type: "image" | "video" };
 
+const CAPTIONS: Record<string, string> = {
+  "photo-01.jpg": "Finished bungalow with a brown metal roof",
+  "photo-02.jpg": "Front view of the finished bungalow",
+  "photo-03.jpg": "Two-storey building during finishing works",
+  "photo-04.jpg": "Plastering and painting under way on a two-storey building",
+  "photo-05.jpg": "Two-storey house with a glass balcony",
+  "photo-06.jpg": "Two-storey commercial building, plastering stage",
+  "photo-07.jpg": "Roadside view of a two-storey commercial building",
+  "photo-08.jpg": "Concrete frame of a two-storey building, side view",
+  "photo-09.jpg": "Slab formwork and reinforcement on a roadside building",
+  "photo-10.jpg": "Roof slab formwork with the site team on top",
+  "photo-11.jpg": "Roadside view of the two-storey commercial building",
+  "photo-12.jpg": "Multi-storey reinforced concrete frame",
+  "photo-13.jpg": "Plastering of a two-storey building's front",
+  "photo-14.jpg": "Pouring a concrete slab over reinforcement mesh",
+  "photo-15.jpg": "Site team placing concrete on a slab",
+  "photo-16.jpg": "Foundation beams and column starter bars",
+  "photo-17.jpg": "Cement and column starter bars on a cast slab",
+  "photo-18.jpg": "Casting a slab beside the column starters",
+  "photo-19.jpg": "Concrete blocks laid out to cure",
+  "photo-20.jpg": "Columns and slab edge on a building site",
+};
+
 function getMedia(): MediaItem[] {
   const dir = path.join(process.cwd(), "public", "gallery");
   if (!fs.existsSync(dir)) return [];
@@ -30,6 +53,8 @@ function getMedia(): MediaItem[] {
 
 export default function GalleryPage() {
   const media = getMedia();
+  const photos = media.filter((m) => m.type === "image");
+  const videos = media.filter((m) => m.type === "video");
 
   return (
     <>
@@ -40,37 +65,63 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="container mx-auto px-4">
-          {media.length === 0 ? (
-            <p className="text-center text-gray-600">
-              New photos and videos are coming soon.{" "}
-              <Link href="/contact" className="text-accent font-semibold">
-                Contact us
-              </Link>{" "}
-              to see our work.
-            </p>
-          ) : (
+      {media.length === 0 && (
+        <section className="py-16">
+          <p className="text-center text-gray-600">
+            New photos and videos are coming soon.{" "}
+            <Link href="/contact" className="text-accent font-semibold">
+              Contact us
+            </Link>{" "}
+            to see our work.
+          </p>
+        </section>
+      )}
+
+      {photos.length > 0 && (
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <h2 className="section-title text-center mb-10">Photos</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {media.map((m) => (
-                <div key={m.name} className="rounded-lg overflow-hidden shadow-lg bg-gray-100">
-                  {m.type === "image" ? (
-                    // eslint-disable-next-line @next/next/no-img-element
+              {photos.map((m) => {
+                const caption = CAPTIONS[m.name] ?? "Tarimbia Construction project";
+                return (
+                  <figure key={m.name} className="rounded-lg overflow-hidden shadow-lg bg-white">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={m.src}
-                      alt="Tarimbia Construction project"
+                      alt={caption}
                       loading="lazy"
                       className="w-full h-64 object-cover"
                     />
-                  ) : (
-                    <video src={m.src} controls preload="metadata" className="w-full h-64 object-cover" />
-                  )}
+                    <figcaption className="p-4 text-sm text-gray-600">{caption}</figcaption>
+                  </figure>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {videos.length > 0 && (
+        <section className="py-16 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <h2 className="section-title text-center mb-10">Videos</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {videos.map((m, i) => (
+                <div key={m.name} className="rounded-lg overflow-hidden shadow-lg bg-black">
+                  <video
+                    src={m.src}
+                    controls
+                    preload="metadata"
+                    aria-label={`Site video ${i + 1}`}
+                    className="w-full"
+                  />
                 </div>
               ))}
             </div>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      )}
     </>
   );
 }
