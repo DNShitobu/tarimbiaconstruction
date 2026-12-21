@@ -6,28 +6,28 @@ import { CONTACT_INFO } from "@/lib/constants";
 const JOB_OPENINGS = [
   {
     title: "Site Engineer",
-    location: "Accra, Ghana",
+    location: "Tamale, Ghana",
     type: "Full-time",
     salary: "Competitive",
     description: "We are looking for an experienced Site Engineer to supervise construction projects and ensure quality delivery.",
   },
   {
     title: "Project Manager",
-    location: "Accra, Ghana",
+    location: "Tamale, Ghana",
     type: "Full-time",
     salary: "Competitive",
     description: "Lead and manage construction projects from inception to completion, ensuring timely delivery within budget.",
   },
   {
     title: "Quantity Surveyor",
-    location: "Accra, Ghana",
+    location: "Tamale, Ghana",
     type: "Full-time",
     salary: "Competitive",
     description: "Prepare costs, budgets, and contracts for construction projects. Manage financial aspects of projects.",
   },
   {
     title: "Safety Officer",
-    location: "Accra, Ghana",
+    location: "Tamale, Ghana",
     type: "Full-time",
     salary: "Competitive",
     description: "Ensure compliance with safety regulations and implement safety procedures on construction sites.",
