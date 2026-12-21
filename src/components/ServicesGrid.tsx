@@ -31,7 +31,7 @@ export default function ServicesGrid() {
                   href={service.href}
                   className="inline-flex items-center text-accent hover:text-accent-dark font-semibold transition-colors"
                 >
-                  Learn More
+                  Enquire
                   <ArrowRight className="w-4 h-4 ml-2" />
                 </Link>
               </div>

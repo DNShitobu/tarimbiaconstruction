@@ -15,17 +15,9 @@ export const NAV_LINKS = [
   {
     label: "Services",
     href: "/services",
-    submenu: [
-      { label: "Building Construction", href: "/services/building" },
-      { label: "Road Construction", href: "/services/road" },
-      { label: "Civil and Electrical Engineering", href: "/services/civil-electrical" },
-      { label: "Glazing Works", href: "/services/glazing" },
-      { label: "Consultancy in Civil Works", href: "/services/consultancy" },
-      { label: "Concrete Products", href: "/services/concrete" },
-      { label: "Facilities Management", href: "/services/facilities" },
-    ],
   },
   { label: "Projects", href: "/projects" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Awards", href: "/awards" },
   { label: "News", href: "/news" },
   { label: "Contact Us", href: "/contact" },
@@ -34,46 +26,81 @@ export const NAV_LINKS = [
 
 export const SERVICES = [
   {
-    title: "Building Construction",
+    title: "Real Estate Development",
     description:
-      "At Tarimbia, we execute jobs commensurate with our status in the industry. We have undertaken and still continue to execute a myriad of projects dispersed across the country.",
-    href: "/services/building",
+      "Planning and delivering residential and commercial property developments from land to handover.",
+    href: "/contact",
     image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
   },
   {
-    title: "Road Construction",
+    title: "Cost Estimation",
     description:
-      "Road construction is one of the main stream construction services we provide. The Company has all the requisite expertise and equipment to guarantee high quality roads are constructed.",
-    href: "/services/road",
-    image: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80",
-  },
-  {
-    title: "Civil and Electrical Engineering",
-    description:
-      "We consider quality delivery as essentially a service rendered to humanity before business. Our expertise in executing projects has increased over the years.",
-    href: "/services/civil-electrical",
-    image: "https://images.unsplash.com/photo-1590353837251-60a7eb803c77?w=800&q=80",
-  },
-  {
-    title: "Glazing Works",
-    description:
-      "Our glazing services provide modern, energy-efficient solutions for commercial and residential buildings with professional installation.",
-    href: "/services/glazing",
-    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80",
-  },
-  {
-    title: "Consultancy in Civil Works",
-    description:
-      "After several years of survival and continuous improvement in marketing and civil works, we believe that we are well equipped to give our clients the requisite information and knowledge.",
-    href: "/services/consultancy",
+      "Clear, detailed cost estimates and bills of quantities so you can budget with confidence.",
+    href: "/contact",
     image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800&q=80",
   },
   {
-    title: "Concrete Products",
+    title: "Structural Drawings",
     description:
-      "Tarimbia has started commercial production and sale of various types of concrete products. These include solid and hollow concrete blocks and kerbstones.",
-    href: "/services/concrete",
+      "Structural designs and drawings prepared for safe, buildable construction.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1590353837251-60a7eb803c77?w=800&q=80",
+  },
+  {
+    title: "Architectural Drawings",
+    description:
+      "Architectural plans, elevations and layouts that turn your ideas into buildable designs.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80",
+  },
+  {
+    title: "Site Supervision",
+    description:
+      "On-site supervision to keep work on schedule, on budget and to specification.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800&q=80",
+  },
+  {
+    title: "Concrete Components",
+    description:
+      "Solid and hollow concrete blocks, kerbstones and other concrete products.",
+    href: "/contact",
     image: "https://images.unsplash.com/photo-1590496793929-36417d3117de?w=800&q=80",
+  },
+  {
+    title: "Consultation",
+    description:
+      "Practical advice on your building and civil works before you commit to a project.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80",
+  },
+  {
+    title: "We Design and Build",
+    description:
+      "One team for design and construction, from first sketch to finished building.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80",
+  },
+  {
+    title: "Renovation",
+    description:
+      "Upgrading and restoring existing buildings, inside and out.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=800&q=80",
+  },
+  {
+    title: "Finishing",
+    description:
+      "Quality finishing works that bring a building to a completed standard.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80",
+  },
+  {
+    title: "Home Decorations",
+    description:
+      "Interior touches and decor to make your home feel finished and personal.",
+    href: "/contact",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
   },
 ];
 
@@ -184,6 +211,7 @@ export const FOOTER_LINKS = [
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Projects", href: "/projects" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Awards", href: "/awards" },
   { label: "News", href: "/news" },
   { label: "Contact Us", href: "/contact" },
