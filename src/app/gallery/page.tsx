@@ -36,6 +36,15 @@ const CAPTIONS: Record<string, string> = {
   "photo-20.jpg": "Columns and slab edge on a building site",
 };
 
+const VIDEO_CAPTIONS: Record<string, string> = {
+  "video-01.mp4": "Foundation trenches and beams ready for the next stage",
+  "video-02.mp4": "Close look at foundation beams and starter bars",
+  "video-03.mp4": "Workers laying out the foundation of a new building",
+  "video-04.mp4": "Foundation blockwork and beams across the site",
+  "video-05.mp4": "Walk through the site past concrete columns and stacked blocks",
+  "video-06.mp4": "Sandcrete block boundary wall between concrete columns",
+};
+
 function getMedia(): MediaItem[] {
   const dir = path.join(process.cwd(), "public", "gallery");
   if (!fs.existsSync(dir)) return [];
@@ -107,17 +116,21 @@ export default function GalleryPage() {
           <div className="container mx-auto px-4">
             <h2 className="section-title text-center mb-10">Videos</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {videos.map((m, i) => (
-                <div key={m.name} className="rounded-lg overflow-hidden shadow-lg bg-black">
-                  <video
-                    src={m.src}
-                    controls
-                    preload="metadata"
-                    aria-label={`Site video ${i + 1}`}
-                    className="w-full"
-                  />
-                </div>
-              ))}
+              {videos.map((m, i) => {
+                const caption = VIDEO_CAPTIONS[m.name] ?? `Site video ${i + 1}`;
+                return (
+                  <figure key={m.name} className="rounded-lg overflow-hidden shadow-lg bg-white">
+                    <video
+                      src={m.src}
+                      controls
+                      preload="metadata"
+                      aria-label={caption}
+                      className="w-full bg-black"
+                    />
+                    <figcaption className="p-4 text-sm text-gray-600">{caption}</figcaption>
+                  </figure>
+                );
+              })}
             </div>
           </div>
         </section>
