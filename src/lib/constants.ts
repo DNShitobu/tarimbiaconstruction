@@ -203,7 +203,7 @@ export const CONTACT_INFO = {
   address: "Kootingli, Tamale, Ghana",
   phone: "+233 55 386 3986 | +233 59 894 8432",
   email: "info@tarimbiaconstruction.com",
-  digitalAddress: "GA-123-4567",
+  digitalAddress: "NT-0748-7533",
 };
 
 export const FOOTER_LINKS = [
